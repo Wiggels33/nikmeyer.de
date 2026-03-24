@@ -76,6 +76,7 @@ const ContactSection = () => {
                     <TextField
                         margin="normal"
                         placeholder={"name"}
+                        label="Name"
                         required
                         fullWidth
                         id="name"
@@ -88,6 +89,7 @@ const ContactSection = () => {
                     <TextField
                         margin="normal"
                         placeholder={"email"}
+                        label="Email"
                         required
                         fullWidth
                         id="email"
@@ -99,6 +101,7 @@ const ContactSection = () => {
                     <TextField
                         margin="normal"
                         placeholder={"message"}
+                        label="Message"
                         required
                         fullWidth
                         name="message"
@@ -131,7 +134,7 @@ const ContactSection = () => {
                 <Typography variant={"body1"} color={theme.palette.secondary.light}>
                     Send me a WhatsApp or just give me a call
                 </Typography>
-                <Button>
+                <Button aria-label="Telefonnummer kopieren">
                     Copy Number
                 </Button>
             </CustomTabPanel>

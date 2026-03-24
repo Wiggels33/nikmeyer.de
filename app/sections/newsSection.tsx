@@ -44,6 +44,7 @@ const NewsSection = () => {
                 </Typography>
                 <Button
                     href={buttonLink}
+                    aria-label="Newsletter abonnieren"
                 >
                     {buttonText}
                 </Button>

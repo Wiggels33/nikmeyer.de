@@ -28,6 +28,19 @@ export const metadata: Metadata = {
     },
 }
 
+const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type'   : 'Person',
+    name      : 'Niklas Meyer',
+    url       : 'https://nikmeyer.de',
+    jobTitle  : 'UX-Engineer & Developer',
+    address   : {
+        '@type'         : 'PostalAddress',
+        addressLocality : 'Würzburg',
+        addressCountry  : 'DE',
+    },
+}
+
 export default function RootLayout({
                                        children,
                                    }: {
@@ -35,6 +48,12 @@ export default function RootLayout({
 }) {
     return (
         <html lang="de" suppressHydrationWarning>
+        <head>
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{__html: JSON.stringify(jsonLd)}}
+            />
+        </head>
         <body>
         <MUIProvider>{children}</MUIProvider>
         </body>

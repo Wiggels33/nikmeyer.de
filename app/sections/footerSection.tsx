@@ -58,7 +58,7 @@ const FooterSection = () => {
                     }}
                     vertical={true}
                 />
-                <Image src={Quote.src} alt={"Quote-icon"} width={133} height={122} className={"absolute top-[100%] right-0 -translate-y-full"}/>
+                <Image src={Quote.src} alt={"Zitat-Symbol für Kundenstimmen"} width={133} height={122} className={"absolute top-[100%] right-0 -translate-y-full"}/>
             </Box>
             <LegalsComponent/>
         </GeneralWrapper>
