@@ -34,7 +34,7 @@ const FromSection = () => {
                     Würzburg
                 </Typography>
             </Box>
-            <Image src={Skyline} alt={"skyline wuerzburg object-contain"} className={"absolute top-7 right-0 left-0"}/>
+            <Image src={Skyline} alt={"Skyline von Würzburg"} className={"absolute top-7 right-0 left-0"}/>
         </GeneralWrapper>
     )
         ;

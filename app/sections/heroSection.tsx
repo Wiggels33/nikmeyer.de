@@ -22,7 +22,7 @@ const HeroSection = () => {
                     top     : 0,
                     left    : theme.spacing(-4),
                 }}
-            >Hi,</Typography>
+            >Hi, I&apos;m Niklas – UX-Engineer &amp; Developer</Typography>
             <Box sx={{
                 position: "absolute",
                     bottom : theme.spacing(-2),
@@ -37,11 +37,13 @@ const HeroSection = () => {
                 <Typography
                     variant={"h2"}
                     color={"white"}
+                    aria-hidden="true"
                 >I&apos;m Niklas</Typography>
                 <Typography
                     variant={"h3"}
                     color={"white"}
-                >UX-Engineer & Developer</Typography>
+                    aria-hidden="true"
+                >UX-Engineer &amp; Developer</Typography>
             </Box>
 
         </GeneralWrapper>

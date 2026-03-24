@@ -36,22 +36,24 @@ const ProjectSection = () => {
                         bottom  : 0,
                     }}>
                     <Typography
-                        variant={'h1'}
+                        variant={'h2'}
                         color={theme.palette.primary.main}
                         sx={{
                             transform    : 'scaleX(-1)',
                             textTransform: 'uppercase',
                             lineHeight   : 1,
+                            fontSize     : '8rem',
                             paddingInlineEnd: theme.spacing(6),
                         }}>
                         Past
                     </Typography>
                     <Typography
-                        variant={'h1'}
+                        variant={'h2'}
                         color={theme.palette.primary.main}
                         sx={{
                             textTransform: 'uppercase',
                             lineHeight   : 1,
+                            fontSize     : '8rem',
                         }}>
                         Projects
                     </Typography>
