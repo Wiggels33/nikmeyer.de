@@ -1,4 +1,3 @@
-'use client';
 import Grid from "./ui/grid";
 import ContactSection from "./sections/contactSection";
 import FromSection from "./sections/fromSection";
@@ -10,8 +9,7 @@ import FooterSection from "./sections/footerSection";
 import TechStackSection from "./sections/techStackSection";
 import CvSection from "./sections/cvSection";
 
-export default function main () {
-
+export default function Main() {
     return (
         <main className={"max-w-[1440px] w-full mx-auto p-6 overflow-x-hidden flex justify-center "}>
             <Grid>
@@ -28,5 +26,3 @@ export default function main () {
         </main>
     )
 }
-
-main.displayName = "Main";
