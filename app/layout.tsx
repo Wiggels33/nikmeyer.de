@@ -1,6 +1,8 @@
 import './styles/globals.css';
 import MUIProvider from "./MUIProvider";
 import {Metadata} from "next";
+import {AIDeepDiveProvider} from "./components/aiDeepDive/AIDeepDiveProvider";
+import AIDeepDiveOverlay from "./components/aiDeepDive/AIDeepDiveOverlay";
 
 export const metadata: Metadata = {
     title      : 'Niklas Meyer – UX-Engineer & Developer aus Würzburg',
@@ -55,7 +57,12 @@ export default function RootLayout({
             />
         </head>
         <body>
-        <MUIProvider>{children}</MUIProvider>
+        <MUIProvider>
+            <AIDeepDiveProvider>
+                {children}
+                <AIDeepDiveOverlay/>
+            </AIDeepDiveProvider>
+        </MUIProvider>
         </body>
         </html>
     )
